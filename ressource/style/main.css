@@ -1,0 +1,64 @@
+@font-face {
+    font-family: 'head';
+    src: url('../../ressource/font/BmSpace/BmSpaceA9-x6O.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'title';
+    src: url('../../ressource/font/B/B.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'core';
+    src: url('../../ressource/font/Arsenal/Arsenal-Regular.ttf') format('truetype');
+}
+.core, p {
+    font-family: 'core', sans-serif;
+    font-size: 2rem;        /* ~32px, c'est gros */
+    font-weight: 700;       /* l'image 1 est en gras */
+    line-height: 1.05;      /* très serré */
+    letter-spacing: 0;
+    text-align: left;
+}
+h1{
+    font-family: 'head';
+}
+.menu {
+    font-family: 'title', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    position: absolute;
+    left: 50%;
+    top: 15%;
+}
+
+.head {
+    font-family: 'head', sans-serif;
+    font-size: 2rem;
+    line-height: 1.1;
+    letter-spacing: 0.05em;
+}
+
+:root {
+    --cyan: #3de6ff;
+    --bleu: #1565ff;
+    --bleu-profond: #0a1fc8;
+    --blanc: #ffffff;
+    --rouge: #ff1a1a;
+    --rose: #ff7ad9;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #3de6ff 0%, #1565ff 50%, #0a1fc8 100%);
+}
+
+.transition{
+    background:red;
+    position: fixed;
+    top: 0; right: 0; bottom: 0; left: 0
+    z-index: ;
+}
