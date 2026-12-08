@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Tom Deleau</title>
+    <link rel="stylesheet" href="../../ressource/style/main.css">
+</head>
+<body>
+<nav class="menu" aria-label="Navigation principale">
+    <a class="menu-logo" href="main.html">Tom Deleau</a>
+    <ul>
+        <li><a href="presentation.html">Présentation</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+</nav>
+
+<main id="contact" class="page">
+    <h1 class="page-title">Contact</h1>
+    <p class="page-kicker">Envoyer un message</p>
+    <div class="page-body">
+        <!-- shortcut: envoi via le client mail (mailto), pas de backend ; brancher un service de formulaire si besoin -->
+        <form class="form" data-mail="tdeleau335@gmail.com">
+            <label>Nom<input name="nom" required autocomplete="name"></label>
+            <label>Email<input name="email" type="email" required autocomplete="email"></label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <button class="btn" type="submit">Envoyer</button>
+            <p class="form-ok" role="status" hidden>Ton client mail s'est ouvert avec le message.</p>
+        </form>
+        <ul class="socials">
+            <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/tom-deleau-lens" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="btn btn-ghost" href="https://github.com/tdeleau335-blip" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+    </div>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Tom Deleau</p>
+</footer>
+
+<script src="../../ressource/script/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# Dossiers de référence (non versionnés)
+ex/
+_portfolio_original/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Secrets / variables locales
+.env
+.env.*
+
+# IntelliJ : fichiers propres à chaque machine
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/dictionaries/
+out/
+
+# VS Code
+.vscode/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+
+# Logs
+*.log

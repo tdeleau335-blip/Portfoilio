@@ -1,0 +1,3363 @@
+{
+  "format": "vectorcraft",
+  "version": 5,
+  "generator": "VectorCraft 0.25.3",
+  "pdfCompatible": true,
+  "pdf": {
+    "mime": "application/pdf",
+    "data": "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ZG9iZS5jb20veGFwLzEuMC9tbS8iICB4bWxuczp4bXBUUGc9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC90L3BnLyIgIHhtbG5zOnBkZj0iaHR0cDovL25zLmFkb2JlLmNvbS9wZGYvMS4zLyIgPjxkYzp0aXRsZT48cmRmOkFsdD48cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlVudGl0bGVkLTE8L3JkZjpsaT48L3JkZjpBbHQ+PC9kYzp0aXRsZT48eG1wOkNyZWF0b3JUb29sPlZlY3RvckNyYWZ0PC94bXA6Q3JlYXRvclRvb2w+PHBkZjpQcm9kdWNlcj5WZWN0b3JDcmFmdDwvcGRmOlByb2R1Y2VyPjxkYzpsYW5ndWFnZT48cmRmOkJhZz48cmRmOmxpPmVuLVVTPC9yZGY6bGk+PC9yZGY6QmFnPjwvZGM6bGFuZ3VhZ2U+PHhtcDpNb2RpZnlEYXRlPjIwMjYtMTItMDhUMTQ6MTQ6MzQrMDA6MDA8L3htcDpNb2RpZnlEYXRlPjx4bXA6Q3JlYXRlRGF0ZT4yMDI2LTEyLTA4VDEyOjM5OjQyKzAwOjAwPC94bXA6Q3JlYXRlRGF0ZT48eG1wVFBnOk5QYWdlcz4xPC94bXBUUGc6TlBhZ2VzPjxkYzpmb3JtYXQ+YXBwbGljYXRpb24vcGRmPC9kYzpmb3JtYXQ+PHhtcE1NOkluc3RhbmNlSUQ+Q3ROeExZc0VvQk5WM3dYdVUzdUhhQT09PC94bXBNTTpJbnN0YW5jZUlEPjx4bXBNTTpEb2N1bWVudElEPkN0TnhMWXNFb0JOVjN3WHVVM3VIYUE9PTwveG1wTU06RG9jdW1lbnRJRD48eG1wTU06UmVuZGl0aW9uQ2xhc3M+ZGVmYXVsdDwveG1wTU06UmVuZGl0aW9uQ2xhc3M+PHBkZjpQREZWZXJzaW9uPjEuNzwvcGRmOlBERlZlcnNpb24+PC9yZGY6RGVzY3JpcHRpb24+PC9yZGY6UkRGPjwveDp4bXBtZXRhPjw/eHBhY2tldCBlbmQ9InIiPz4KZW5kc3RyZWFtCmVuZG9iagoxNiAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMSAwIFIvTWV0YWRhdGEgMTUgMCBSL0xhbmcoZW4tVVMpPj4KZW5kb2JqCnhyZWYKMCAxNwowMDAwMDAwMDAwIDY1NTM1IGYNCjAwMDAwMDAwMTYgMDAwMDAgbg0KMDAwMDAwMDA2NyAwMDAwMCBuDQowMDAwMDAwMTE2IDAwMDAwIG4NCjAwMDAwMDAxNjcgMDAwMDAgbg0KMDAwMDAwMDIxOCAwMDAwMCBuDQowMDAwMDAwMjcxIDAwMDAwIG4NCjAwMDAwMDAzMjQgMDAwMDAgbg0KMDAwMDAwMDM3NyAwMDAwMCBuDQowMDAwMDAwNTEzIDAwMDAwIG4NCjAwMDAwMDA2NTkgMDAwMDAgbg0KMDAwMDAwMDg5NyAwMDAwMCBuDQowMDAwMDAxMTY2IDAwMDAwIG4NCjAwMDAwMDI5NzYgMDAwMDAgbg0KMDAwMDAwMzk4NCAwMDAwMCBuDQowMDAwMDA0MTI1IDAwMDAwIG4NCjAwMDAwMDUzMzAgMDAwMDAgbg0KdHJhaWxlcgo8PC9TaXplIDE3L1Jvb3QgMTYgMCBSL0luZm8gMTQgMCBSL0lEWyhDdE54TFlzRW9CTlYzd1h1VTN1SGFBPT0pKEN0TnhMWXNFb0JOVjN3WHVVM3VIYUE9PSldPj4Kc3RhcnR4cmVmCjU0MDQKJSVFT0Y="
+  },
+  "document": {
+    "version": 3,
+    "title": "Untitled-1",
+    "units": "Points",
+    "rulers": "artboard",
+    "color_mode": "Rgb",
+    "artboards": [
+      {
+        "id": 1,
+        "name": "projects-bg",
+        "rect": {
+          "x0": 0.0,
+          "y0": 0.0,
+          "x1": 1920.0,
+          "y1": 1080.0
+        },
+        "show_center_mark": false,
+        "show_cross_hairs": false
+      }
+    ],
+    "layers": [
+      {
+        "id": 1,
+        "name": "Layer 1",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 0
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 2,
+              "name": "fond",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.019607844,
+                        "g": 0.07450981,
+                        "b": 0.28235295
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            0.0,
+                            0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            1080.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            0.0,
+                            1080.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "rectangle",
+                  "w": 1920.0,
+                  "h": 1080.0,
+                  "radii": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "xf": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            {
+              "id": 3,
+              "name": "bande bleue",
+              "opacity": 0.7,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.11764706,
+                        "g": 0.35686275,
+                        "b": 1.0
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            0.0,
+                            760.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            300.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            560.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            0.0,
+                            1020.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 4,
+              "name": "filet cyan",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.0,
+                        "g": 0.83137256,
+                        "b": 1.0
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            0.0,
+                            700.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            240.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            258.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            0.0,
+                            718.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 5,
+              "name": "ombre basse",
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.007843138,
+                        "g": 0.039215688,
+                        "b": 0.18039216
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            0.0,
+                            1080.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            520.0,
+                            1080.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            744.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1920.0,
+                            620.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 6,
+              "name": "lignes de vitesse",
+              "opacity": 0.09,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9607843,
+                        "g": 0.972549,
+                        "b": 1.0
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 0.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1754.0,
+                            91.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4160.0,
+                            90.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4160.0,
+                            111.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1815.0,
+                            112.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4151.0,
+                            307.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4150.0,
+                            320.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1808.0,
+                            128.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4131.0,
+                            477.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4129.0,
+                            490.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1738.0,
+                            126.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4111.0,
+                            595.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4106.0,
+                            618.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1853.0,
+                            165.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4083.0,
+                            719.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4077.0,
+                            742.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1818.0,
+                            170.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4047.0,
+                            848.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4042.0,
+                            865.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1775.0,
+                            181.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3958.0,
+                            1096.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3946.0,
+                            1122.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1829.0,
+                            238.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3841.0,
+                            1338.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3835.0,
+                            1349.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1720.0,
+                            191.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3760.0,
+                            1475.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3752.0,
+                            1488.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1721.0,
+                            207.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3670.0,
+                            1610.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3649.0,
+                            1638.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1734.0,
+                            240.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3543.0,
+                            1772.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3523.0,
+                            1795.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1687.0,
+                            217.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3407.0,
+                            1919.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3398.0,
+                            1929.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1719.0,
+                            268.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3302.0,
+                            2020.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3278.0,
+                            2041.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1710.0,
+                            281.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3177.0,
+                            2126.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3155.0,
+                            2144.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1720.0,
+                            322.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3048.0,
+                            2222.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3019.0,
+                            2242.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1692.0,
+                            307.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2921.0,
+                            2306.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2896.0,
+                            2320.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1653.0,
+                            285.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2699.0,
+                            2427.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2670.0,
+                            2441.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1641.0,
+                            313.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2452.0,
+                            2532.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2438.0,
+                            2537.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1623.0,
+                            330.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2229.0,
+                            2602.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2214.0,
+                            2606.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1620.0,
+                            376.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2113.0,
+                            2631.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2082.0,
+                            2637.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1588.0,
+                            308.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1911.0,
+                            2666.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1875.0,
+                            2671.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1572.0,
+                            353.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1689.0,
+                            2687.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1660.0,
+                            2688.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1551.0,
+                            411.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1503.0,
+                            2689.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1467.0,
+                            2688.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1542.0,
+                            269.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1314.0,
+                            2678.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1284.0,
+                            2675.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1499.0,
+                            413.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1092.0,
+                            2647.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1062.0,
+                            2642.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1496.0,
+                            313.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            854.0,
+                            2592.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            835.0,
+                            2587.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1474.0,
+                            318.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            646.0,
+                            2524.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            634.0,
+                            2520.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1487.0,
+                            254.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            516.0,
+                            2471.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            502.0,
+                            2465.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1458.0,
+                            273.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            305.0,
+                            2367.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            291.0,
+                            2360.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1460.0,
+                            243.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            154.0,
+                            2277.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            123.0,
+                            2257.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1372.0,
+                            338.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2.0,
+                            2172.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -20.0,
+                            2155.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1415.0,
+                            248.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -186.0,
+                            2017.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -213.0,
+                            1992.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1335.0,
+                            305.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -314.0,
+                            1892.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -330.0,
+                            1876.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1403.0,
+                            212.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -488.0,
+                            1691.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -498.0,
+                            1679.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1356.0,
+                            230.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -577.0,
+                            1570.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -588.0,
+                            1555.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1412.0,
+                            175.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -688.0,
+                            1396.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -698.0,
+                            1379.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1326.0,
+                            204.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -773.0,
+                            1237.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -783.0,
+                            1217.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1323.0,
+                            176.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -878.0,
+                            994.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -889.0,
+                            964.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1388.0,
+                            137.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -943.0,
+                            793.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -952.0,
+                            762.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1254.0,
+                            142.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1000.0,
+                            543.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1006.0,
+                            509.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1327.0,
+                            108.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1031.0,
+                            305.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1033.0,
+                            282.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1380.0,
+                            95.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1039.0,
+                            175.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1039.0,
+                            145.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1364.0,
+                            86.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1040.0,
+                            51.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1039.0,
+                            34.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1391.0,
+                            76.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1032.0,
+                            -116.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1031.0,
+                            -129.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1334.0,
+                            59.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1017.0,
+                            -253.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -1015.0,
+                            -267.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1296.0,
+                            41.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -999.0,
+                            -369.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -992.0,
+                            -406.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1341.0,
+                            38.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -971.0,
+                            -503.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -967.0,
+                            -521.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1268.0,
+                            -0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -927.0,
+                            -669.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -922.0,
+                            -683.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1333.0,
+                            -8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -834.0,
+                            -923.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -825.0,
+                            -946.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1358.0,
+                            -8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -782.0,
+                            -1039.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -776.0,
+                            -1052.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1390.0,
+                            -7.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -710.0,
+                            -1177.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -693.0,
+                            -1208.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1345.0,
+                            -46.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -651.0,
+                            -1278.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -630.0,
+                            -1311.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1417.0,
+                            -10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -576.0,
+                            -1392.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -560.0,
+                            -1415.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1322.0,
+                            -106.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -457.0,
+                            -1550.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -432.0,
+                            -1581.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1396.0,
+                            -70.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -309.0,
+                            -1718.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -296.0,
+                            -1731.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1388.0,
+                            -98.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -209.0,
+                            -1816.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -184.0,
+                            -1839.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1435.0,
+                            -73.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -28.0,
+                            -1969.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            -11.0,
+                            -1982.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1398.0,
+                            -170.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            171.0,
+                            -2108.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            205.0,
+                            -2129.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1431.0,
+                            -168.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            380.0,
+                            -2227.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            412.0,
+                            -2243.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1470.0,
+                            -118.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            515.0,
+                            -2291.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            540.0,
+                            -2301.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1483.0,
+                            -111.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            625.0,
+                            -2336.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            636.0,
+                            -2340.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1464.0,
+                            -218.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            770.0,
+                            -2387.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            801.0,
+                            -2397.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1485.0,
+                            -229.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            948.0,
+                            -2437.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            986.0,
+                            -2446.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1533.0,
+                            -114.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1208.0,
+                            -2486.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1230.0,
+                            -2489.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1545.0,
+                            -112.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1357.0,
+                            -2502.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1374.0,
+                            -2503.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1563.0,
+                            -214.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1569.0,
+                            -2510.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1607.0,
+                            -2510.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1585.0,
+                            -207.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1759.0,
+                            -2502.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1789.0,
+                            -2500.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1601.0,
+                            -223.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1885.0,
+                            -2490.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1916.0,
+                            -2486.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1615.0,
+                            -150.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2119.0,
+                            -2449.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2152.0,
+                            -2442.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1621.0,
+                            -125.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2257.0,
+                            -2415.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2290.0,
+                            -2405.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1645.0,
+                            -127.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2485.0,
+                            -2340.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2523.0,
+                            -2325.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1682.0,
+                            -169.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2649.0,
+                            -2271.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2684.0,
+                            -2254.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1651.0,
+                            -81.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2774.0,
+                            -2209.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2788.0,
+                            -2202.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1668.0,
+                            -71.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2996.0,
+                            -2078.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3025.0,
+                            -2058.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1734.0,
+                            -123.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3193.0,
+                            -1933.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3224.0,
+                            -1908.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1690.0,
+                            -50.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3321.0,
+                            -1823.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3341.0,
+                            -1804.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1756.0,
+                            -102.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3404.0,
+                            -1743.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3432.0,
+                            -1714.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1743.0,
+                            -64.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3538.0,
+                            -1598.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3563.0,
+                            -1568.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1728.0,
+                            -26.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3692.0,
+                            -1398.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3712.0,
+                            -1369.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1738.0,
+                            -18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3776.0,
+                            -1270.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3786.0,
+                            -1253.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1772.0,
+                            -17.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3877.0,
+                            -1090.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3885.0,
+                            -1073.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1768.0,
+                            -1.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3935.0,
+                            -969.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3950.0,
+                            -934.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1856.0,
+                            -16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4004.0,
+                            -796.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4014.0,
+                            -769.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1801.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4060.0,
+                            -625.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4070.0,
+                            -588.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1730.0,
+                            56.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4107.0,
+                            -433.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4112.0,
+                            -406.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1729.0,
+                            68.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4137.0,
+                            -252.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4140.0,
+                            -235.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    },
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            1806.0,
+                            81.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4158.0,
+                            -12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4159.0,
+                            4.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 7,
+              "opacity": 0.45,
+              "kind": {
+                "type": "text",
+                "kind": {
+                  "kind": "point"
+                },
+                "xf": [
+                  1.0988245009897195,
+                  -0.2754655293499684,
+                  0.47778249094060266,
+                  1.1473965060692586,
+                  1933.4382804843208,
+                  686.9954701191488
+                ],
+                "runs": [
+                  {
+                    "text": "PROJETS",
+                    "style": {
+                      "font_family": "Montserrat Black",
+                      "font_style": "Regular",
+                      "size": 260.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "none"
+                      },
+                      "stroke": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.0,
+                          "g": 0.83137256,
+                          "b": 1.0
+                        }
+                      },
+                      "stroke_width": 2.5423728813559316,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  }
+                ],
+                "para": {
+                  "justify": "Right",
+                  "left_indent": 0.0,
+                  "right_indent": 0.0,
+                  "first_line_indent": 0.0,
+                  "space_before": 0.0,
+                  "space_after": 0.0,
+                  "hyphenate": false,
+                  "mojikumi": "lineEndHalf",
+                  "burasagari": "standard",
+                  "korean_line_break_anywhere": false
+                }
+              },
+              "bbox_angle": 14.073505593123611
+            }
+          ]
+        }
+      }
+    ],
+    "swatches": [
+      {
+        "name": "[None]",
+        "paint": {
+          "type": "none"
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Black",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.10980392,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.94509804,
+            "g": 0.3529412,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.96862745,
+            "g": 0.5764706,
+            "b": 0.11764706
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Amber",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9843137,
+            "g": 0.6901961,
+            "b": 0.23137255
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9882353,
+            "g": 0.93333334,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.8509804,
+            "g": 0.8784314,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Lime",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.7764706,
+            "b": 0.24705882
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.22352941,
+            "g": 0.70980394,
+            "b": 0.2901961
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Emerald",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.57254905,
+            "b": 0.27058825
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Teal",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.40784314,
+            "b": 0.21568628
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Aqua",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.13333334,
+            "g": 0.70980394,
+            "b": 0.4509804
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.6627451,
+            "b": 0.6156863
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.16078432,
+            "g": 0.67058825,
+            "b": 0.8862745
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Azure",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.44313726,
+            "b": 0.7372549
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Blue",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.18039216,
+            "g": 0.19215687,
+            "b": 0.57254905
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Indigo",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.105882354,
+            "g": 0.078431375,
+            "b": 0.39215687
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Violet",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4,
+            "g": 0.1764706,
+            "b": 0.5686275
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Purple",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.5764706,
+            "g": 0.15294118,
+            "b": 0.56078434
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Magenta",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.61960787,
+            "g": 0.0,
+            "b": 0.3647059
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rose",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.83137256,
+            "g": 0.078431375,
+            "b": 0.3529412
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Pink",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.11764706,
+            "b": 0.4745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Brown",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.78039217,
+            "g": 0.69803923,
+            "b": 0.6
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Tan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6,
+            "g": 0.5254902,
+            "b": 0.45882353
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Coffee",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4509804,
+            "g": 0.3882353,
+            "b": 0.34117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Chocolate",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3254902,
+            "g": 0.2784314,
+            "b": 0.25490198
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sand",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.7764706,
+            "g": 0.6117647,
+            "b": 0.42745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Copper",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6509804,
+            "g": 0.4862745,
+            "b": 0.32156864
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rust",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.38431373,
+            "b": 0.22352941
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Walnut",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.45882353,
+            "g": 0.29803923,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Espresso",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3764706,
+            "g": 0.21960784,
+            "b": 0.07450981
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Radial White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Radial",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sunset",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.83137256,
+                  "g": 0.078431375,
+                  "b": 0.3529412
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Ocean",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.16078432,
+                  "g": 0.67058825,
+                  "b": 0.8862745
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.18039216,
+                  "g": 0.19215687,
+                  "b": 0.57254905
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      }
+    ],
+    "swatch_groups": [
+      {
+        "name": "Grays",
+        "swatches": [
+          {
+            "name": "K=90",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.9
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=80",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.8
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=70",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.7
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=60",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.6
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=50",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.5
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=40",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.4
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=30",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.3
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=20",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.2
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=10",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      },
+      {
+        "name": "Brights",
+        "swatches": [
+          {
+            "name": "Bright Red",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.11372549,
+                "b": 0.14509805
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Yellow",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.9019608,
+                "b": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Green",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.0,
+                "g": 0.9019608,
+                "b": 0.4627451
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Blue",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.16078432,
+                "g": 0.4745098,
+                "b": 1.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Violet",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.8352941,
+                "g": 0.0,
+                "b": 0.9764706
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      }
+    ],
+    "graphic_styles": [
+      {
+        "name": "Default Graphic Style",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 1,
+        "unit_box": true
+      },
+      {
+        "name": "Black Outline",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "none"
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 2,
+        "unit_box": true
+      },
+      {
+        "name": "Heavy Ink",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.105882354,
+                  "g": 0.078431375,
+                  "b": 0.39215687
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 4.0
+            }
+          ]
+        },
+        "id": 3,
+        "unit_box": true
+      },
+      {
+        "name": "Sunshine",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.94509804,
+                  "g": 0.3529412,
+                  "b": 0.14117648
+                }
+              },
+              "width": 2.0
+            }
+          ]
+        },
+        "id": 4,
+        "unit_box": true
+      }
+    ],
+    "symbols": [],
+    "guides": [],
+    "grid": {
+      "spacing": 72.0,
+      "subdivisions": 8
+    },
+    "raster_effects_ppi": 72.0,
+    "images": {},
+    "next_id": 8,
+    "metadata": {
+      "author": "",
+      "authorTitle": "",
+      "description": "",
+      "keywords": [],
+      "rating": 0,
+      "copyrightStatus": "unknown",
+      "copyrightNotice": "",
+      "copyrightUrl": "",
+      "created": 1796733582,
+      "modified": 1796739274
+    }
+  },
+  "images": {}
+}

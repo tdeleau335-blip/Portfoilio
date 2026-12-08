@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets – Tom Deleau</title>
+    <meta name="description" content="Portfolio de Tom Deleau, étudiant en BUT Informatique, à la recherche d'un stage à partir du 12/04/2027.">
+    <!-- Une seule police : Barlow Condensed (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Barre de navigation (la même sur chaque page, copiée dans chaque fichier) ===== -->
+<header class="nav">
+    <a href="index.html" class="nav-logo"><img src="images/logo.svg" alt="Tom Deleau – accueil" width="60" height="30"></a>
+
+    <!-- Bouton burger : visible seulement sur mobile -->
+    <button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav id="nav-menu" class="nav-menu">
+        <a href="apropos.html">À propos</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html" class="actif" aria-current="page">Projets</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="section">
+        <h1 class="titre">Projets</h1>
+
+        <h3 class="sous-titre">Personnels</h3>
+        <div class="cartes">
+            <article class="carte">
+                <span class="badge badge-encours">En cours</span>
+                <h4>Extension Minecraft</h4>
+                <p>Création d'une extension pour Minecraft Java, avec une bibliothèque web.</p>
+                <p class="techno">Java</p>
+            </article>
+            <article class="carte">
+                <span class="badge badge-encours">En cours</span>
+                <h4>Jeu RPG</h4>
+                <p>Développement d'un jeu de rôle dans le navigateur.</p>
+                <p class="techno">JavaScript</p>
+            </article>
+        </div>
+
+        <h3 class="sous-titre">Universitaires</h3>
+        <div class="cartes">
+            <article class="carte">
+                <span class="badge">Juin 2026</span>
+                <h4>Gestion d'un cabinet médical</h4>
+                <p>Application de bureau pour gérer un cabinet médical.</p>
+                <p class="techno">Java · JavaFX</p>
+            </article>
+            <article class="carte">
+                <span class="badge">Juin 2026</span>
+                <h4>Base de données</h4>
+                <p>Conception et réalisation d'une base de données.</p>
+                <p class="techno">SQL · PostgreSQL</p>
+            </article>
+            <article class="carte">
+                <span class="badge">Mai 2026</span>
+                <h4>Jeu Pac-Man</h4>
+                <p>Programmation du jeu Pac-Man.</p>
+                <p class="techno">Java · JavaFX</p>
+            </article>
+            <article class="carte">
+                <span class="badge">Mai 2026</span>
+                <h4>Plus court chemin dans un graphe</h4>
+                <p>Plusieurs scripts pour calculer le chemin le plus court dans un graphe.</p>
+                <p class="techno">Python</p>
+            </article>
+            <article class="carte">
+                <span class="badge">Décembre 2025</span>
+                <h4>Site statique</h4>
+                <p>Création d'un site web statique.</p>
+                <p class="techno">HTML · CSS</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="pied">
+    <p>Tom Deleau – Courcelles-lès-Lens</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

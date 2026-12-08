@@ -3,19 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio</title>
-
+    <title>Tom Deleau — Portfolio</title>
     <link rel="stylesheet" href="../../ressource/style/main.css">
 </head>
 <body>
 
-<div class="menu">
-    <h1>Deleau Tom</h1>
-    <p>Présentation</p>
-    <p>Compétences</p>
-    <p>Projets</p>
-    <p>Contact</p>
-</div>
-<div class="transition">d</div>
+<main class="accueil">
+    <!-- Gauche (blanc) : identité, stage, contact -->
+    <section class="fiche">
+        <p class="page-kicker">Portfolio</p>
+        <h1><span>Tom</span> Deleau</h1>
+        <p class="fiche-stage">Recherche un stage à partir du <strong>12/04/2027</strong></p>
+        <div class="fiche-actions">
+            <a class="btn" href="mailto:tdeleau335@gmail.com?subject=Contact%20portfolio">Me contacter</a>
+            <a class="btn btn-ghost" href="../../ressource/cv.pdf" download>Télécharger mon CV</a>
+        </div>
+        <ul class="fiche-liens">
+            <li><a href="https://www.linkedin.com/in/tom-deleau-lens" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/tdeleau335-blip" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+    </section>
+
+    <!-- Droite (bleu) : menu des pages, façon P3 -->
+    <nav class="p3menu" aria-label="Pages du portfolio">
+        <ul>
+            <li style="--i:0"><a href="presentation.html">Présentation</a></li>
+            <li style="--i:1"><a href="competences.html">Compétences</a></li>
+            <li style="--i:2"><a href="projets.html">Projets</a></li>
+            <li style="--i:3"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</main>
+
+<script src="../../ressource/script/main.js"></script>
 </body>
 </html>
