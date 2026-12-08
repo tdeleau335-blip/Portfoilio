@@ -6,5 +6,6 @@
   "scripts": {
     "test": "echo \"Error: no test specifieds\" && exit 1"
   },
-  "private": true
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE"
 }
