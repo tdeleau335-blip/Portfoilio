@@ -271,7 +271,28 @@ button { font: inherit; cursor: pointer; border: 0; }
 }
 .card .card-date.date-encours { background: var(--cyan); }
 .tags { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.tags li { padding: 0 0.5rem; font: 700 0.9rem var(--cond); letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid var(--cyan); color: var(--cyan); }
+.tags > * { padding: 0 0.5rem; font: 700 0.9rem var(--cond); letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid var(--cyan); color: var(--cyan); }
+/* Cartes générées depuis GitHub : clic pour afficher le détail */
+.card summary { display: block; list-style: none; cursor: pointer; }
+.card summary::-webkit-details-marker { display: none; }
+.card summary::after {
+    content: '+ Détails';
+    display: block;
+    margin-top: 1rem;
+    font: italic 700 1.05rem var(--cond);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+}
+.card details[open] summary::after { content: '− Fermer'; }
+.card summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 6px; }
+.card:has(details[open]) { grid-column: 1 / -1; }
+.card-resume { display: block; color: var(--gris); }
+.card-detail { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--bleu); }
+.card-detail > * + * { margin-top: 0.75rem; }
+.card-detail h3 { font: 700 1.3rem var(--cond); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cyan); }
+.card-detail ul { padding-left: 1.2rem; color: var(--gris); }
+.card-detail a { color: var(--cyan); }
 .card-links { display: flex; gap: 1.25rem; margin-top: 1rem; }
 .card-links a { font: italic 700 1.05rem var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--cyan); }
 .card-links a:hover { color: var(--blanc); }

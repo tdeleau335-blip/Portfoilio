@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specifieds\" && exit 1"
+    "projets": "node scripts/projets.mjs",
+    "test": "node --test scripts/projets.test.mjs"
   },
   "private": true,
   "license": "SEE LICENSE IN LICENSE"
