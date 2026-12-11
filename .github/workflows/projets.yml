@@ -1,24 +1,39 @@
-name: Projets depuis GitHub
+name: Projets et mise en ligne
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: '0 6 * * *' # 6h UTC = 7h à Paris en hiver, 8h en été
   workflow_dispatch: # bouton « Run workflow » pour lancer à la main
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  maj:
+  deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/projets.mjs
+
+      - name: Projets depuis les dépôts GitHub
+        run: node scripts/projets.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Le push du bot ne relance pas ce workflow (pas de boucle) : la mise en ligne se fait ici même
       - name: Commit si la page a changé
         run: |
           git diff --quiet && exit 0
@@ -26,3 +41,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Mise à jour automatique des projets"
           git push
+
+      # Les pages passent à la racine du site et l'accueil devient index.html
+      - name: Préparer le site
+        run: |
+          mkdir _site
+          cp www/public/*.html _site/
+          cp -r ressource _site/
+          rm -f _site/ressource/*.vectorcraft
+          mv _site/main.html _site/index.html
+          sed -i -e 's|\.\./\.\./ressource/|ressource/|g' -e 's|href="main.html"|href="./"|g' _site/*.html
+
+      - uses: actions/upload-pages-artifact@v3
+      - id: deployment
+        uses: actions/deploy-pages@v4
